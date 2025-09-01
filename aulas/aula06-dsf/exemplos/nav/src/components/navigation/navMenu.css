@@ -1,0 +1,81 @@
+/* Reset local ao menu */
+.navbar ul, .navbar li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Container do menu */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 2px solid #f1f1f1;
+    padding: 0.5rem 2rem;
+    font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Linha principal do menu */
+.menu {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+/* Cada item da linha principal */
+.menu-item {
+    position: relative; /* necessário pro submenu absoluto */
+}
+
+/* Links */
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover {
+    background-color: #f7f7f7;
+    color: #ff6600;
+}
+
+/* Ativo */
+.navbar .active {
+    background-color: #ff6600;
+    color: #fff !important;
+}
+
+/* Submenu (dropdown) */
+.submenu {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: calc(100% + 8px);
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 0.5rem;
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    flex-direction: column;
+    gap: 0.25rem;
+    z-index: 10;
+}
+
+/* Mostra submenu no hover do item pai */
+.menu-item.has-submenu:hover .submenu {
+    display: flex;
+}
+
+.submenu a {
+    display: block;
+    padding: 0.45rem 0.6rem;
+    color: #444;
+    border-radius: 6px;
+}
+
+.submenu a:hover {
+    background-color: #f7f7f7;
+    color: #ff6600;
+}

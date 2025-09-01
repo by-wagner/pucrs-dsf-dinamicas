@@ -1,0 +1,22 @@
+.caminho {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-family: "Segoe UI", Roboto, sans-serif;
+    padding: 0.5rem 2rem;
+}
+
+.caminho a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.2s ease;
+}
+
+.caminho a:hover {
+    color: #ff6600;
+}
+
+.caminho span {
+    color: #aaa;
+}

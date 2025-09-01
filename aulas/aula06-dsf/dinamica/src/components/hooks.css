@@ -1,0 +1,56 @@
+.Contador {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.Contador.add {
+    background-color: #e6ffed;
+    color: #155724;
+}
+
+.Contador.remove {
+    background-color: #ffe6e6;
+    color: #721c24;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:first-of-type {
+    background-color: #28a745;
+    color: white;
+}
+
+button:first-of-type:hover {
+    background-color: #218838;
+}
+
+button:last-of-type {
+    background-color: #dc3545;
+    color: white;
+}
+
+button:last-of-type:hover {
+    background-color: #c82333;
+}
